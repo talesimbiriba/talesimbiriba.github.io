@@ -1,0 +1,33 @@
+- id: physics
+  title: Physics-guided machine learning
+  image: /figs/NODA.png
+  alt: Reference flow fields and prediction errors at three points in time
+  brief: Can a model recover a physical quantity that no sensor measures directly?
+  caption: Reference fields (top) and neural operator prediction errors (bottom).
+  text: |
+    Two models can agree on every measurement and disagree about what happens inside a system. With Luis González-Gudiño, I study how much physics a model needs to identify these hidden states. We also ask how accurately we can recover them from a limited set of noisy observations.
+
+    In navigation and tracking, we use neural networks to correct missing dynamics while preserving the meaning of position and velocity. For systems described by partial differential equations, we developed a recursive method that updates a neural operator’s predictions as measurements arrive.
+  papers: [smoother, partial, operators, tracking]
+- id: adaptive
+  title: Adaptive probabilistic learning
+  image: /assets/bayesian-jammer-heatmaps.jpg
+  alt: Five heatmaps showing estimates of a radio interference field
+  brief: When a signal source moves, how much should we trust earlier measurements?
+  caption: Estimates of radio interference from a propagation model and a neural network.
+  text: |
+    Measurements collected before a transmitter moves can make a map more confident about the wrong location. I study how to detect changes and decide which observations to keep as a model learns online. At PRISM, Luis González-Gudiño studies gradual drift and abrupt changes. Narin Rahimzadeh studies how to map interference and track its sources in cities.
+
+    The same question arises when combining data across sensors or people. My work on Bayesian fusion accounts for information that several estimates share. In federated learning, we study how to group participants whose data follow similar distributions.
+  papers: [clustered, hybrid, fusion]
+- id: decisions
+  title: Decisions under uncertainty
+  image: /figs/TMSMap.png
+  alt: A motor cortex response surface and the corresponding map of stimulation sites
+  brief: Which measurement would change the decision we make next?
+  caption: A response surface and stimulation sites for motor cortex mapping.
+  text: |
+    A receiver searching for radio interference must choose where to sample next. In work led by Luis González-Gudiño, we used Bayesian optimization to plan a path by estimating what each candidate measurement could tell us about the source.
+
+    I study when two models suggest the same action even if we cannot tell which model is correct. With Alexandra R. Freeman and Rahul Kulkarni, I also study how uncertain rewards affect the choices that generative flow networks learn to make.
+  papers: [active, kalkanli2025dependencyaware, tms]

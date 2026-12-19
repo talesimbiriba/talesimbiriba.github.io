@@ -1,0 +1,84 @@
+- title: Health and human behavior
+  id: health
+  projects:
+    - title: Wearable sensing and behavioral prediction
+      image: ASD.png
+      alt: Wearable sensor data, a prediction model, and a timeline of behavioral events
+      text: |
+        Aggressive behavior in autistic youth can occur with little warning. In an NIH-supported collaboration, we studied whether physiological signals from wearables could help predict the onset of an episode in an inpatient setting.
+
+        We subsequently used point processes to model the timing of events. We now ask when physiological signals add information beyond an individual’s behavioral history.
+      papers: [potter2026temporal, wearable, imbiriba2020petraaggression]
+    - title: Modeling the lower urinary tract
+      image: BLADDERFlowchart.jpg
+      alt: Feedback between physiological models, neural networks, and measured signals
+      text: |
+        The Biomechanistic Modeling with Deep Differential Equations (BLADDER) project combines biophysical models of the lower urinary tract with deep differential equations. We use a neural network to learn missing dynamics from partial measurements. The challenge is to preserve the physiological meaning of the quantities that we cannot observe directly.
+
+        Our recursive neural ordinary differential equation (RNODE) approach uses a modified Newton method for state and parameter estimation. Related work alternates between estimating hidden states and learning the missing equations.
+      papers: [physiology, partial, demirkaya_hybridckf_2021, imbiriba_hybrid_2022]
+    - title: Mapping the motor cortex
+      image: TMSMap.png
+      alt: Motor response strength and candidate sites for stimulation
+      text: |
+        Transcranial magnetic stimulation maps the motor cortex by stimulating different locations and recording muscle responses. We developed Gaussian process methods to select the next location using entropy, mutual information, and ideas from particle filtering. This work received a Best Technical Paper Award at PETRA 2020.
+      papers: [tms, razieh2020active, imbiribagppf2020]
+- title: Remote sensing and environmental monitoring
+  id: environment
+  projects:
+    - title: Hyperspectral unmixing
+      image: SU.png
+      alt: Materials and their spectra contributing to a single mixed pixel
+      text: |
+        A satellite pixel can contain several materials. During my PhD, I began studying how to identify those materials, called endmembers, and estimate their proportions from a mixed spectrum.
+
+        My work covers nonlinear mixing, variability in the spectra of individual materials, regularization, and changes over time. We use inverse problems, matrix and tensor factorization, kernel methods, and interpretable neural networks to separate those effects.
+      papers: [unmixing, borsoi_dkfunmix_2023, borsoi2021review, borsoi_imfusion_tip_2018, imbiriba_tgrs_2018, imbiriba2018glmm, imbiriba_tip_2016]
+    - title: Water mapping and flood monitoring
+      image: CharlesRiver.png
+      alt: Satellite images of the Charles River and their corresponding water classifications
+      text: |
+        Satellites that capture fine spatial detail often revisit a location less frequently. We developed recursive filters and smoothers to combine measurements from different instruments and produce detailed image sequences at shorter intervals.
+
+        We also use earlier observations to classify land and water in each new image. The National Geographic Society supported this work. At PRISM, we are studying how algal blooms evolve in freshwater systems.
+      papers: [haoqing2026robust, water, li_onlinefusion_isprs_2023, li2022online]
+    - title: Detecting plastic litter in rivers
+      image: PlasticClassification.png
+      alt: Examples of plastic objects and spectral classifications under different conditions
+      text: |
+        We compared hyperspectral and RGB images for classifying macroplastic debris in water. Snapshot hyperspectral cameras capture a range of wavelengths at once, which makes them promising for studying how plastic moves along a river.
+      papers: [hanson2023vision]
+- title: Navigation, sensing, and security
+  id: navigation
+  projects:
+    - title: Resilient satellite navigation
+      image: Resilient.png
+      alt: Satellite receivers sharing information to locate a radio interference source
+      text: |
+        Radio interference can disrupt signals from global navigation satellite systems. In RESILIENT, we study how receivers can detect interference locally, locate sources collaboratively while protecting private observations, and use the interference itself as a positioning signal.
+
+        I am co-PI and lead the UMass Boston subaward of this $1.2 million NSF collaboration. My group’s original allocation was 25 percent. Our methods include augmented physics-based models, federated learning, and active path planning.
+      papers: [active, hybrid, nardin2022jamming, nardin_jammingloc_perform_apbm_2023, wu_fedjammerclass_plans_2023]
+    - title: Cognitive radar networks
+      image: RBTargetRecognition.png
+      alt: Multiple radar stations combining evidence about an aircraft through Bayesian fusion
+      text: |
+        I contributed as a co-investigator to three Department of Defense projects with Northeastern University, the Kostas Research Institute, and the Army Research Laboratory. We developed methods to detect and mitigate jamming and spoofing, infer the behavior of distributed radar networks, and classify aircraft using measurements from multiple radars.
+
+        These projects use online inverse Bayesian inference to model behavior and recursive Bayesian classification to combine radar cross-section measurements over time.
+      papers: [11153051, radar, ghanem2026recursive]
+- title: Statistical signal processing
+  id: estimation
+  projects:
+    - title: Learning corrections to physical models
+      image: APBM.png
+      alt: A neural network adding a correction to a physics-based model
+      text: |
+        I build models that combine first principles with learned corrections. Physical constraints and regularization help keep hidden states interpretable when no training labels are available. I study how these models learn from a complete dataset or update sequentially as measurements arrive.
+      papers: [tracking, imbiriba_hybrid_2022, borsoi_dkfunmix_2023]
+    - title: Online learning and recursive Bayesian estimation
+      image: Lorentz.png
+      alt: Estimated and reference trajectories of the Lorenz dynamical system
+      text: |
+        Recursive estimation uses each new measurement to update what we know about a changing system. My early work applied Bayesian decision theory to adaptive echo cancellation. I went on to study indoor navigation with online neural networks and Gaussian processes, particle filtering, and multitemporal hyperspectral imaging.
+      papers: [fusion, operators, imbiribaplans2020indoor, imbiribagppf2020, imbiriba_tsp_2018]

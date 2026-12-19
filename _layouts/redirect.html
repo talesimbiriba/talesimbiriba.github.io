@@ -1,9 +1,13 @@
----
-layout: page
----
-{{ content }}
-<script>
-  window.onload = function() {
-    window.location.replace("{{ page.redirect }}");
-  }
-</script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · {{ page.title }}</title>
+  <meta http-equiv="refresh" content="0; url={{ page.redirect }}">
+  <link rel="canonical" href="{{ page.redirect | absolute_url }}">
+</head>
+<body>
+  <p><a href="{{ page.redirect }}">Open {{ site.title }}’s CV (PDF)</a></p>
+</body>
+</html>

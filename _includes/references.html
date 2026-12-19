@@ -1,0 +1,6 @@
+<div class="refs">
+  {% for id in include.ids %}
+    {% assign paper = site.data.publications | where: 'id', id | first %}
+    <a href="/publications/#{{ id }}" title="{{ paper.title | escape }}">{{ paper.short | default: paper.venue }} {{ paper.year }}</a>
+  {% endfor %}
+</div>

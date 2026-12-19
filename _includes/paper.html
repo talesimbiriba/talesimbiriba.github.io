@@ -1,0 +1,9 @@
+<article class="paper" id="{{ p.id }}" data-venue="{{ p.short | escape }}" data-type="{{ p.type }}" data-year="{{ p.year }}">
+  <div class="label">{{ p.year }}<span>{{ p.type }}</span></div>
+  <div>
+    <h3>{% if p.links.size > 0 %}<a href="{% for ref in p.links limit:1 %}{{ ref[1] | escape }}{% endfor %}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3>
+    <p>{{ p.authors | escape | replace: 'T. Imbiriba', '<strong>T. Imbiriba</strong>' }}</p>
+    <em>{{ p.venue | escape }}</em>
+    {% for link in p.links %}<a class="source" href="{{ link[1] | escape }}">{{ link[0] }} ↗</a>{% endfor %}
+  </div>
+</article>

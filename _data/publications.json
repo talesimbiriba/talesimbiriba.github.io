@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "smoother",
+    "title": "RTS Smoother-Guided Learning of Physics-Based Neural Differential Models",
+    "authors": "A. Demirkaya, G. Stratis, T. Imbiriba, Z. D. Danziger, D. Erdoğmuş",
+    "venue": "Transactions on Machine Learning Research",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=GmMtDQ54iR",
+      "Preprint": "https://arxiv.org/abs/2607.15180"
+    },
+    "short": "TMLR"
+  },
+  {
+    "id": "ghanem2026recursive",
+    "title": "Recursive Deep Inverse Reinforcement Learning",
+    "authors": "P. Ghanem, O. Howell, M. Potter, P. Closas, A. Ramezani, D. Erdoğmuş, T. Imbiriba",
+    "venue": "Transactions on Machine Learning Research",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=bYItLUU135"
+    },
+    "short": "TMLR"
+  },
+  {
+    "id": "guan2026aggregation",
+    "title": "Aggregation-Free Heterogeneous Federated Learning with Data-Free Knowledge Exchange",
+    "authors": "H. Guan, X. Zhao, C. Zheng, A. Yang, T. Imbiriba, S. Pei",
+    "venue": "Transactions on Machine Learning Research",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "DBLP": "https://dblp.org/rec/journals/tmlr/GuanZZYIP26"
+    },
+    "short": "TMLR"
+  },
+  {
+    "id": "haoqing2026robust",
+    "title": "Robust Recursive Fusion of Multi-Resolution Multispectral Images with Location-Aware Neural Network",
+    "authors": "H. Li, R. Borsoi, T. Imbiriba, P. Closas",
+    "venue": "Remote Sensing",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.3390/rs18101478"
+    }
+  },
+  {
+    "id": "11501220",
+    "title": "Trends and Challenges in Next-Generation GNSS Interference Management",
+    "authors": "L. Marata, M. Jaramillo-Civill, T. Imbiriba, P. Välisuo, H. Kuusniemi, E. S. Lohan, P. Closas",
+    "venue": "IEEE Aerospace and Electronic Systems Magazine",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/MAES.2026.3689026"
+    },
+    "short": "IEEE TAES"
+  },
+  {
+    "id": "potter2026temporal",
+    "title": "Temporal point process modeling of aggressive behavior onset in psychiatric inpatient youths with autism",
+    "authors": "M. Potter, M. Everett, A. Singh, G. Stratis, Y. Watanabe, A. Demirkaya, D. Erdoğmuş, T. Imbiriba, M. S. Goodwin",
+    "venue": "Scientific Reports",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1038/s41598-026-46996-8",
+      "Preprint": "https://arxiv.org/abs/2503.15821"
+    }
+  },
+  {
+    "id": "clustered",
+    "title": "A Bayesian Framework for Clustered Federated Learning",
+    "authors": "P. Wu, T. Imbiriba, P. Closas",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "year": 2026,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TPAMI.2025.3637562",
+      "Paper": "https://collaborate.umb.edu/en/publications/a-bayesian-framework-for-clustered-federated-learning/"
+    },
+    "short": "IEEE TPAMI"
+  },
+  {
+    "id": "hybrid",
+    "title": "Bayesian Jammer Localization with a Hybrid CNN and Path-Loss Mixture of Experts",
+    "authors": "M. Jaramillo-Civill, L. González-Gudiño, T. Imbiriba, P. Closas",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2026,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP55912.2026.11462213",
+      "Paper": "https://collaborate.umb.edu/en/publications/bayesian-jammer-localization-with-a-hybrid-cnn-and-path-loss-mixt/",
+      "Preprint": "https://arxiv.org/abs/2510.20666"
+    },
+    "short": "ICASSP · Hybrid models"
+  },
+  {
+    "id": "active",
+    "title": "Active Jammer Localization via Acquisition-Aware Path Planning",
+    "authors": "L. González-Gudiño, M. Jaramillo-Civill, P. Closas, T. Imbiriba",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2026,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP55912.2026.11461302",
+      "Preprint": "https://arxiv.org/abs/2510.14790"
+    },
+    "short": "ICASSP · Path planning"
+  },
+  {
+    "id": "sunger2026ssplain",
+    "title": "SSplain: Sparse and Smooth Explainer for Retinopathy of Prematurity Classification",
+    "authors": "E. Sunger, T. Imbiriba, P. Campbell, D. Erdoğmuş, S. Ioannidis, J. Dy",
+    "venue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "year": 2026,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/WACV61042.2026.00171"
+    },
+    "short": "WACV"
+  },
+  {
+    "id": "11153051",
+    "title": "Random Finite Set-Based Mitigation of Radar Range Deception Jamming for Single-Target Tracking",
+    "authors": "H. Calatrava, A. Ranganathan, T. Imbiriba, G. Schirner, M. Akçakaya, P. Closas",
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TAES.2025.3606848"
+    },
+    "short": "IEEE TAES · Jamming"
+  },
+  {
+    "id": "kalkanli2025dependencyaware",
+    "title": "Dependency-aware Maximum Likelihood Estimation for Active Learning",
+    "authors": "B. Kalkanli, T. Imbiriba, S. Ioannidis, D. Erdoğmuş, J. Dy",
+    "venue": "Transactions on Machine Learning Research",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=qDVDSXXGK1"
+    },
+    "short": "TMLR"
+  },
+  {
+    "id": "shlezinger_aikalman_spm2025",
+    "title": "Artificial Intelligence-Aided Kalman Filters: AI-Augmented Designs for Kalman-Type Algorithms",
+    "authors": "N. Shlezinger, G. Revach, A. Ghosh, S. Chatterjee, S. Tang, T. Imbiriba, J. Duník, O. Straka, P. Closas, Y. C. Eldar",
+    "venue": "IEEE Signal Processing Magazine",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/MSP.2025.3569395"
+    }
+  },
+  {
+    "id": "wu_navi_federated",
+    "title": "Federated Learning of Jamming Classifiers: From Global to Personalized Models",
+    "authors": "P. Wu, H. Calatrava, T. Imbiriba, P. Closas",
+    "venue": "NAVIGATION: Journal of the Institute of Navigation",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.33012/navi.688",
+      "Paper": "https://navi.ion.org/content/72/1/navi.688"
+    }
+  },
+  {
+    "id": "peters_2025",
+    "title": "RSVP keyboard with inquiry preview: mixed performance and user experience with an adaptive, multimodal typing interface combining EEG and switch input",
+    "authors": "B. Peters, B. Celik, D. Gaines, D. Galvin-McLaughlin, T. Imbiriba, M. Kinsella, D. Klee, M. Lawhead, T. Memmott, N. Smedemark-Margulies, J. Wiedrick, D. Erdoğmuş, B. Oken, K. Vertanen, M. Fried-Oken",
+    "venue": "Journal of Neural Engineering",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1088/1741-2552/ada8e0"
+    }
+  },
+  {
+    "id": "potter2024continuously",
+    "title": "Continuously Optimizing Radar Placement With Model-Predictive Path Integrals",
+    "authors": "M. Potter, S. Tang, P. Ghanem, M. Stojanovic, P. Closas, M. Akçakaya, B. Wright, M. Necsoiu, D. Erdoğmuş, M. Everett, T. Imbiriba",
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TAES.2025.3528397"
+    },
+    "short": "IEEE TAES"
+  },
+  {
+    "id": "physiology",
+    "title": "A Hybrid ODE-NN Framework for Modeling Incomplete Physiological Systems",
+    "authors": "A. Demirkaya, K. Lockwood, G. Stratis, T. Imbiriba, I. Ilies, S. Rampersad, E. Alhajjar, G. Guidoboni, Z. C. Danziger, D. Erdoğmuş",
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TBME.2024.3505796",
+      "Paper": "https://pubmed.ncbi.nlm.nih.gov/40030364/"
+    },
+    "short": "IEEE TBME"
+  },
+  {
+    "id": "radar",
+    "title": "Multistatic-Radar RCS-Signature Recognition of Aerial Vehicles: A Bayesian Fusion Approach",
+    "authors": "M. Potter, M. Akçakaya, M. Necsoiu, G. Schirner, D. Erdoğmuş, T. Imbiriba",
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+    "year": 2025,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TAES.2024.3445323",
+      "Paper": "https://collaborate.umb.edu/en/publications/multistatic-radar-rcs-signature-recognition-of-aerial-vehicles-a-/",
+      "Preprint": "https://arxiv.org/abs/2402.17987"
+    },
+    "short": "IEEE TAES · Recognition"
+  },
+  {
+    "id": "straka_apbm_fusion2025",
+    "title": "Interpretable Augmented Physics-Based Model for Estimation and Tracking",
+    "authors": "O. Straka, J. Duník, P. Closas, T. Imbiriba",
+    "venue": "2025 28th International Conference on Information Fusion (FUSION)",
+    "year": 2025,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.23919/FUSION65864.2025.11124036"
+    },
+    "short": "FUSION"
+  },
+  {
+    "id": "jaramillo-civil_federated_ion2025",
+    "title": "Jammer Source Localization with Federated Learning",
+    "authors": "M. Jaramillo-Civill, P. Wu, A. Nardin, T. Imbiriba, P. Closas",
+    "venue": "2025 IEEE/ION Position, Location and Navigation Symposium (PLANS)",
+    "year": 2025,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/PLANS61210.2025.11028278"
+    },
+    "short": "PLANS"
+  },
+  {
+    "id": "sunger_markovtype_2025",
+    "title": "MarkovType: A Markov Decision Process Strategy for Non-Invasive Brain-Computer Interfaces Typing Systems",
+    "authors": "E. Sunger, Y. Bicer, D. Erdoğmuş, T. Imbiriba",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "year": 2025,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1609/aaai.v39i27.35064",
+      "Paper": "https://ojs.aaai.org/index.php/AAAI/article/view/35064"
+    },
+    "short": "AAAI"
+  },
+  {
+    "id": "partial",
+    "title": "Learning Physics Informed Neural ODEs with Partial Measurements",
+    "authors": "P. Ghanem, A. Demirkaya, T. Imbiriba, A. Ramezani, Z. Danziger, D. Erdoğmuş",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "year": 2025,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1609/aaai.v39i16.33846",
+      "Paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33846"
+    },
+    "short": "AAAI"
+  },
+  {
+    "id": "water",
+    "title": "Recursive classification of satellite imaging time-series: An application to land cover mapping",
+    "authors": "H. Calatrava, B. Duvvuri, H. Li, R. Borsoi, E. Beighley, D. Erdoğmuş, P. Closas, T. Imbiriba",
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.isprsjprs.2024.09.003",
+      "Paper": "https://collaborate.umb.edu/en/publications/recursive-classification-of-satellite-imaging-time-series-an-appl/",
+      "Preprint": "https://arxiv.org/abs/2301.01796"
+    },
+    "short": "ISPRS"
+  },
+  {
+    "id": "tang2024augmented",
+    "title": "Augmented Physics-Based Models for High-Order Markov Filtering",
+    "authors": "S. Tang, T. Imbiriba, J. Duník, O. Straka, P. Closas",
+    "venue": "Sensors",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "Paper": "https://www.mdpi.com/1424-8220/24/18/6132"
+    }
+  },
+  {
+    "id": "smedemark-margulies2024fast",
+    "title": "Fast and Expressive Gesture Recognition using a Combination-Homomorphic Electromyogram Encoder",
+    "authors": "N. Smedemark-Margulies, Y. Bicer, E. Sunger, T. Imbiriba, E. Tunik, D. Erdoğmuş, M. Yarossi, R. Walters",
+    "venue": "Transactions on Machine Learning Research",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=j5T4pcLbcY"
+    },
+    "short": "TMLR"
+  },
+  {
+    "id": "akbar2024102386",
+    "title": "Advancing post-traumatic seizure classification and biomarker identification: Information decomposition based multimodal fusion and explainable machine learning with missing neuroimaging data",
+    "authors": "M. N. Akbar, S. F. Ruf, A. Singh, R. Faghihpirayesh, R. Garner, A. Bennett, C. Alba, M. L. Rocca, T. Imbiriba, D. Erdoğmuş, D. Duncan",
+    "venue": "Computerized Medical Imaging and Graphics",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.compmedimag.2024.102386",
+      "Paper": "https://www.sciencedirect.com/science/article/pii/S0895611124000636"
+    }
+  },
+  {
+    "id": "yunus_gestureclass_2023",
+    "title": "User Training With Error Augmentation for sEMG-Based Gesture Classification",
+    "authors": "Y. Bicer, N. Smedemark-Margulies, B. Celik, E. Sunger, R. Orendorff, S. Naufel, T. Imbiriba, D. Erdoğmuş, E. Tunik, M. Yarossi",
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TNSRE.2024.3372512"
+    },
+    "short": "IEEE TNSRE"
+  },
+  {
+    "id": "fusion",
+    "title": "Bayesian Data Fusion With Shared Priors",
+    "authors": "P. Wu, T. Imbiriba, V. Elvira, P. Closas",
+    "venue": "IEEE Transactions on Signal Processing",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TSP.2023.3343564",
+      "Preprint": "https://arxiv.org/abs/2212.07311"
+    },
+    "short": "IEEE TSP"
+  },
+  {
+    "id": "tracking",
+    "title": "Augmented physics-based machine learning for navigation and tracking",
+    "authors": "T. Imbiriba, O. Straka, J. Duník, P. Closas",
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+    "year": 2024,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TAES.2023.3328853",
+      "Paper": "https://collaborate.umb.edu/en/publications/augmented-physics-based-machine-learning-for-navigation-and-track/"
+    },
+    "short": "IEEE TAES"
+  },
+  {
+    "id": "li_onlinefusion_2025",
+    "title": "A Variational Approach for Robust Online Fusion of Multiresolution Multispectral Images",
+    "authors": "H. Li, R. Borsoi, T. Imbiriba, P. Closas",
+    "venue": "2024 32nd European Signal Processing Conference (EUSIPCO)",
+    "year": 2024,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.23919/EUSIPCO63174.2024.10715320"
+    }
+  },
+  {
+    "id": "10768256",
+    "title": "Noise Identification for Data-Augmented Physics-Based State-Space Models",
+    "authors": "J. Duník, O. Straka, O. Kost, S. Tang, T. Imbiriba, P. Closas",
+    "venue": "2024 IEEE Workshop on Signal Processing Systems (SiPS)",
+    "year": 2024,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/SiPS62058.2024.00026"
+    }
+  },
+  {
+    "id": "operators",
+    "title": "Learning semilinear neural operators: A unified recursive framework for prediction and data assimilation",
+    "authors": "A. Singh, R. A. Borsoi, D. Erdoğmuş, T. Imbiriba",
+    "venue": "The Twelfth International Conference on Learning Representations",
+    "year": 2024,
+    "type": "Conference",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=ZMv6zKYYUs",
+      "Preprint": "https://arxiv.org/abs/2402.15656"
+    },
+    "short": "ICLR"
+  },
+  {
+    "id": "abstract-shilcusky2024bayesian",
+    "title": "Bayesian optimization of variational wave functions",
+    "authors": "A. Shilcusky, G. LaMountain, T. Imbiriba, P. Closas, A. Feiguin",
+    "venue": "Bulletin of the American Physical Society",
+    "year": 2024,
+    "type": "Abstract",
+    "links": {
+      "Program": "https://meetings-archive.aps.org/mar/2024/y59"
+    }
+  },
+  {
+    "id": "wearable",
+    "title": "Wearable biosensing to predict imminent aggressive behavior in psychiatric inpatient youths with autism",
+    "authors": "T. Imbiriba, A. Demirkaya, A. Singh, D. Erdoğmuş, M. S. Goodwin",
+    "venue": "JAMA Network Open",
+    "year": 2023,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1001/jamanetworkopen.2023.48898",
+      "Paper": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2813185"
+    }
+  },
+  {
+    "id": "unmixing",
+    "title": "Learning Interpretable Deep Disentangled Neural Networks for Hyperspectral Unmixing",
+    "authors": "R. A. Borsoi, D. Erdoğmuş, T. Imbiriba",
+    "venue": "IEEE Transactions on Computational Imaging",
+    "year": 2023,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TCI.2023.3321985",
+      "Code": "https://github.com/ricardoborsoi/IDNet_release",
+      "Preprint": "https://arxiv.org/abs/2310.02340"
+    },
+    "short": "IEEE TCI"
+  },
+  {
+    "id": "borsoi_dkfunmix_2023",
+    "title": "Dynamical Hyperspectral Unmixing With Variational Recurrent Neural Networks",
+    "authors": "R. A. Borsoi, T. Imbiriba, P. Closas",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2023,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2023.3266660",
+      "Preprint": "https://arxiv.org/abs/2303.10566"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "li_onlinefusion_isprs_2023",
+    "title": "Online fusion of multi-resolution multispectral images with weakly supervised temporal dynamics",
+    "authors": "H. Li, B. Duvvuri, R. Borsoi, T. Imbiriba, E. Beighley, D. Erdoğmuş, P. Closas",
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "year": 2023,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.isprsjprs.2023.01.012",
+      "Preprint": "https://arxiv.org/abs/2301.02598"
+    },
+    "short": "ISPRS"
+  },
+  {
+    "id": "calatrava_plans_2023",
+    "title": "On the Impact of Sampling on Deep Sequential State Estimation",
+    "authors": "H. Calatrava, R. A. Borsoi, T. Imbiriba, P. Closas",
+    "venue": "2023 57th Asilomar Conference on Signals, Systems, and Computers",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/IEEECONF59524.2023.10476916"
+    }
+  },
+  {
+    "id": "lockwood_roman_2023",
+    "title": "Gaussian Process-Based Prediction of Human Trajectories to Promote Seamless Human-Robot Handovers",
+    "authors": "K. Lockwood, G. Strenge, Y. Bicer, T. Imbiriba, M. P. Furmanek, T. Padir, D. Erdoğmuş, E. Tunik, M. Yarossi",
+    "venue": "2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/RO-MAN57019.2023.10309536"
+    }
+  },
+  {
+    "id": "hanson2023vision",
+    "title": "A Vision for Cleaner Rivers: Harnessing Snapshot Hyperspectral Imaging to Detect Macro-Plastic Litter",
+    "authors": "N. Hanson, A. Demirkaya, D. Erdoğmuş, A. Stubbins, T. Padır, T. Imbiriba",
+    "venue": "IEEE WHISPERS 2023 - 13th Workshop on hyperspectral image and signal processing: evolution in remote sensing",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/WHISPERS61460.2023.10431362",
+      "Preprint": "https://arxiv.org/abs/2307.12145"
+    },
+    "short": "WHISPERS"
+  },
+  {
+    "id": "asghari-esfeden_realtime_obj_loc_h2h_2023",
+    "title": "Real-Time Object Localization for Human-Robot Handover",
+    "authors": "S. Asghari-Esfeden, G. Strenge, K. Lockwood, Y. Bicer, T. Imbiriba, M. Furmanek, M. Yarossi, E. Tunik, T. Padir, D. Erdoğmuş",
+    "venue": "Proceedings of the 16th International Conference on PErvasive Technologies Related to Assistive Environments",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3594806.3594854"
+    },
+    "short": "PETRA"
+  },
+  {
+    "id": "wu_fedjammerclass_plans_2023",
+    "title": "Jammer classification with Federated Learning",
+    "authors": "P. Wu, H. Calatrava, T. Imbiriba, P. Closas",
+    "venue": "2023 IEEE/ION Position, Location and Navigation Symposium (PLANS)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/PLANS53410.2023.10140124"
+    },
+    "short": "PLANS · Federated learning"
+  },
+  {
+    "id": "nardin_jammingloc_perform_apbm_2023",
+    "title": "Crowdsourced Jammer Localization Using APBMs: Performance Analysis Considering Observations Disruption",
+    "authors": "A. Nardin, T. Imbiriba, P. Closas",
+    "venue": "2023 IEEE/ION Position, Location and Navigation Symposium (PLANS)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/PLANS53410.2023.10140023"
+    },
+    "short": "PLANS · Localization"
+  },
+  {
+    "id": "tang2023parametric",
+    "title": "On Parametric Misspecified Bayesian Cramér-Rao Bound: An Application to Linear/Gaussian Systems",
+    "authors": "S. Tang, G. LaMountain, T. Imbiriba, P. Closas",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP49357.2023.10095758"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "nardin2022jamming",
+    "title": "Jamming Source Localization Using Augmented Physics-Based Model",
+    "authors": "A. Nardin, T. Imbiriba, P. Closas",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP49357.2023.10095731"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "singh2022inv",
+    "title": "Inv-Senet: Invariant Self Expression Network for Clustering Under Biased Data",
+    "authors": "A. Singh, A. Singh, A. Masoomi, T. Imbiriba, E. Learned-Miller, D. Erdoğmuş",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP49357.2023.10094998"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "smedemark2022recursive",
+    "title": "Recursive Estimation of User Intent From Noninvasive Electroencephalography Using Discriminative Models",
+    "authors": "N. Smedemark-Margulies, B. Celik, T. Imbiriba, A. Kocanaogullari, D. Erdoğmuş",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP49357.2023.10095715"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "borsoi_deep_disentang_2023",
+    "title": "A Deep Disentangled Approach for Interpretable Hyperspectral Unmixing",
+    "authors": "R. A. Borsoi, T. Imbiriba, D. Erdoğmuş",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2023,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP49357.2023.10095764"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "stratis2022sample",
+    "title": "Sample generation for the spin-fermion model using neural networks",
+    "authors": "G. Stratis, P. Weinberg, T. Imbiriba, P. Closas, A. E. Feiguin",
+    "venue": "Phys. Rev. B",
+    "year": 2022,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1103/PhysRevB.106.205112"
+    }
+  },
+  {
+    "id": "azari2022automated",
+    "title": "Automated deep learning-based wide-band receiver",
+    "authors": "B. Azari, H. Cheng, N. Soltani, H. Li, Y. Li, M. Belgiovine, T. Imbiriba, S. D’Oro, T. Melodia, Y. Wang",
+    "venue": "Computer Networks",
+    "year": 2022,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.comnet.2022.109367"
+    }
+  },
+  {
+    "id": "park2022federated",
+    "title": "Federated Learning for Indoor Localization via Model Reliability With Dropout",
+    "authors": "J. Park, J. Moon, T. Kim, P. Wu, T. Imbiriba, P. Closas, S. Kim",
+    "venue": "IEEE Communications Letters",
+    "year": 2022,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/LCOMM.2022.3170878"
+    }
+  },
+  {
+    "id": "soltani_ieee_iot_mag_2022",
+    "title": "Neural Network-Based OFDM Receiver for Resource Constrained IoT Devices",
+    "authors": "N. Soltani, H. Cheng, M. Belgiovine, Y. Li, H. Li, B. Azari, S. D'Oro, T. Imbiriba, T. Melodia, P. Closas, Y. Wang, D. Erdoğmuş, K. Chowdhury",
+    "venue": "IEEE Internet of Things Magazine",
+    "year": 2022,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/IOTM.001.2200051"
+    }
+  },
+  {
+    "id": "li_deepaecunmixing2021",
+    "title": "Model-Based Deep Autoencoder Networks for Nonlinear Hyperspectral Unmixing",
+    "authors": "H. Li, R. A. Borsoi, T. Imbiriba, P. Closas, J. C. M. Bermudez, D. Erdoğmuş",
+    "venue": "IEEE Geoscience and Remote Sensing Letters",
+    "year": 2022,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/LGRS.2021.3075138"
+    }
+  },
+  {
+    "id": "lockwood_handover_2022",
+    "title": "Leveraging Submovements for Prediction and Trajectory Planning for Human-Robot Handover",
+    "authors": "K. Lockwood, Y. Bicer, S. Asghari-Esfeden, T. Zhu, M. Furmanek, M. Mangalam, G. Strenge, T. Imbiriba, M. Yarossi, T. Padir, D. Erdoğmuş, E. Tunik",
+    "venue": "International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)",
+    "year": 2022,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3529190.3529220"
+    }
+  },
+  {
+    "id": "imbiriba_hybrid_2022",
+    "title": "Hybrid Neural Network Augmented Physics-based Models for Nonlinear Filtering",
+    "authors": "T. Imbiriba, A. Demirkaya, J. Duník, O. Straka, D. Erdoğmuş, P. Closas",
+    "venue": "2022 25th International Conference on Information Fusion (FUSION)",
+    "year": 2022,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.23919/FUSION49751.2022.9841291"
+    },
+    "short": "FUSION"
+  },
+  {
+    "id": "li2022online",
+    "title": "Online multi-resolution fusion of space-borne multispectral images",
+    "authors": "H. Li, B. Duvvuri, R. Borsoi, T. Imbiriba, E. Beighley, D. Erdoğmuş, P. Closas",
+    "venue": "2022 IEEE Aerospace Conference (AERO)",
+    "year": 2022,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/AERO53065.2022.9843578",
+      "Preprint": "https://arxiv.org/abs/2204.12566"
+    },
+    "short": "IEEE Aerospace"
+  },
+  {
+    "id": "abstract-stratis2022sample",
+    "title": "Sample generation for the spin-fermion model using neural networks",
+    "authors": "G. Stratis, P. Weinberg, T. Imbiriba, P. Closas, A. Feiguin",
+    "venue": "Bulletin of the American Physical Society",
+    "year": 2022,
+    "type": "Abstract",
+    "links": {}
+  },
+  {
+    "id": "borsoi2021",
+    "title": "Fast Unmixing and Change Detection in Multitemporal Hyperspectral Data",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. Bermudez, C. Richard",
+    "venue": "IEEE Transactions on Computational Imaging",
+    "year": 2021,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TCI.2021.3112118"
+    },
+    "short": "IEEE TCI"
+  },
+  {
+    "id": "borsoi2021review",
+    "title": "Spectral Variability in Hyperspectral Data Unmixing: A comprehensive review",
+    "authors": "R. Borsoi, T. Imbiriba, J. C. M. Bermudez, C. Richard, J. Chanussot, L. Drumetz, J.- Y. Tourneret, A. Zare, C. Jutten",
+    "venue": "IEEE Geoscience and Remote Sensing Magazine",
+    "year": 2021,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/MGRS.2021.3071158",
+      "Preprint": "https://arxiv.org/abs/2001.07307"
+    },
+    "short": "IEEE GRSM"
+  },
+  {
+    "id": "tms",
+    "title": "Efficient TMS-based Motor Cortex Mapping Using Gaussian Process Active Learning",
+    "authors": "R. Faghihpirayesh, M. Yarossi, T. Imbiriba, D. Brooks, E. Tunik, D. Erdoğmuş",
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "year": 2021,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TNSRE.2021.3105644",
+      "Paper": "https://pubmed.ncbi.nlm.nih.gov/34406942/"
+    },
+    "short": "IEEE TNSRE"
+  },
+  {
+    "id": "demirkaya_hybridckf_2021",
+    "title": "Cubature Kalman Filter Based Training of Hybrid Differential Equation Recurrent Neural Network Physiological Dynamic Models",
+    "authors": "A. Demirkaya, T. Imbiriba, K. Lockwood, S. Rampersad, E. Alhajjar, G. Guidoboni, Z. Danziger, D. Erdoğmuş",
+    "venue": "2021 43rd Annual International Conference of the IEEE Engineering in Medicine Biology Society (EMBC)",
+    "year": 2021,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/EMBC46164.2021.9631038"
+    },
+    "short": "EMBC"
+  },
+  {
+    "id": "wu_personalizedfed_2021",
+    "title": "Personalized Federated Learning over non-IID Data for Indoor Localization",
+    "authors": "P. Wu, T. Imbiriba, J. Park, S. Kim, P. Closas",
+    "venue": "2021 IEEE 22nd International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)",
+    "year": 2021,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/SPAWC51858.2021.9593115"
+    }
+  },
+  {
+    "id": "abstract-duvvuri2021recursive",
+    "title": "Recursive Bayesian Classification for Water Mapping",
+    "authors": "B. Duvvuri, H. Li, R. Borsoi, T. Imbiriba, D. Erdoğmuş, E. Beighley, P. Closas",
+    "venue": "AGU Fall Meeting 2021",
+    "year": 2021,
+    "type": "Abstract",
+    "links": {}
+  },
+  {
+    "id": "abstract-li_fusion_agu_2021",
+    "title": "Online multi-resolution image fusion: an application for water mapping",
+    "authors": "H. Li, B. Duvvuri, R. Borsoi, T. Imbiriba, E. Beighley, D. Erdoğmuş, P. Closas",
+    "venue": "Earth and Space Science Open Archive",
+    "year": 2021,
+    "type": "Abstract",
+    "links": {
+      "DOI": "https://doi.org/10.1002/essoar.10509887.1"
+    }
+  },
+  {
+    "id": "borsoi2020_deeplibraryaug",
+    "title": "Deep Generative Models for Library Augmentation in Multiple Endmember Spectral Mixture Analysis",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez, C. Richard",
+    "venue": "IEEE Geoscience and Remote Sensing Letters",
+    "year": 2020,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/LGRS.2020.3007161"
+    }
+  },
+  {
+    "id": "borsoikalman_em_unmixing2020",
+    "title": "Kalman Filtering and Expectation Maximization for Multitemporal Spectral Unmixing",
+    "authors": "R. A. Borsoi, T. Imbiriba, P. Closas, J. C. M. Bermudez, C. Richard",
+    "venue": "IEEE Geoscience and Remote Sensing Letters",
+    "year": 2020,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/LGRS.2020.3025781"
+    }
+  },
+  {
+    "id": "borsoi2020blindkernel",
+    "title": "A blind multiscale spatial regularization framework for kernel-based spectral unmixing",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez, C. Richard",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2020,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2020.2978342"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "borsoi_imfusion_tip_2018",
+    "title": "Super-Resolution for Hyperspectral and Multispectral Image Fusion Accounting for Seasonal Spectral Variability",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2020,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2019.2928895",
+      "Preprint": "https://arxiv.org/abs/1808.10072"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "borsoi_multiscalevar_2018",
+    "title": "A Data Dependent Multiscale Model for Hyperspectral Unmixing With Spectral Variability",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2020,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2020.2963959",
+      "Preprint": "https://arxiv.org/abs/1808.01047"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "imbiribaplans2020indoor",
+    "title": "Recursive Gaussian Processes and Fingerprinting for Indoor Navigation",
+    "authors": "T. Imbiriba, P. Wu, G. LaMountain, D. Erdoğmuş, P. Closas",
+    "venue": "2020 IEEE/ION Position, Location and Navigation Symposium (PLANS)",
+    "year": 2020,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/PLANS46316.2020.9110187"
+    },
+    "short": "PLANS"
+  },
+  {
+    "id": "imbiriba2020petraaggression",
+    "title": "Biosensor prediction of aggression in youth with autism using kernel-based methods",
+    "authors": "T. Imbiriba, D. C. Cumpanasoiu, J. Heathers, S. Ioannidis, D. Erdoğmuş, M. S. Goodwin",
+    "venue": "Proceedings of the 13th ACM International Conference on PErvasive Technologies Related to Assistive Environments",
+    "year": 2020,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3389189.3389199"
+    },
+    "short": "PETRA"
+  },
+  {
+    "id": "razieh2020active",
+    "title": "Motor Cortex Mapping using Active Gaussian Processes",
+    "authors": "R. Faghihpirayesh, T. Imbiriba, M. Yarossi, E. Tunik, D. Brooks, D. Erdoğmuş",
+    "venue": "PETRA 2020 - 2020 PErvasive Technologies Related to Assistive Environments (PETRA)",
+    "year": 2020,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1145/3389189.3389202"
+    },
+    "short": "PETRA"
+  },
+  {
+    "id": "imbiribagppf2020",
+    "title": "Enhancing Particle Filtering using Gaussian Processes",
+    "authors": "T. Imbiriba, P. Closas",
+    "venue": "2020 IEEE 23rd International Conference on Information Fusion (FUSION)",
+    "year": 2020,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.23919/FUSION45008.2020.9190631"
+    },
+    "short": "FUSION"
+  },
+  {
+    "id": "borsoi_vac_2019",
+    "title": "Deep Generative Endmember Modeling: An Application to Unsupervised Spectral Unmixing",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez",
+    "venue": "IEEE Transactions on Computational Imaging",
+    "year": 2019,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TCI.2019.2948726",
+      "Preprint": "https://arxiv.org/abs/1902.05528"
+    },
+    "short": "IEEE TCI"
+  },
+  {
+    "id": "imbiriba_tgrs_2018",
+    "title": "Low-Rank Tensor Modeling for Hyperspectral Unmixing Accounting for Spectral Variability",
+    "authors": "T. Imbiriba, R. A. Borsoi, J. C. M. Bermudez",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "year": 2019,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TGRS.2019.2949543",
+      "Preprint": "https://arxiv.org/abs/1811.02413"
+    },
+    "short": "IEEE TGRS"
+  },
+  {
+    "id": "borsoi2017_multiscale",
+    "title": "A Fast Multiscale Spatial Regularization for Sparse Hyperspectral Unmixing",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. M. Bermudez, C. Richard",
+    "venue": "IEEE Geoscience and Remote Sensing Letters",
+    "year": 2019,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/LGRS.2018.2878394"
+    }
+  },
+  {
+    "id": "borsoi2019icassp",
+    "title": "Improved Hyperspectral Unmixing with Endmember Variability Parametrized Using an Interpolated Scaling Tensor",
+    "authors": "R. A. Borsoi, T. Imbiriba, J. C. Moreira Bermudez",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2019,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP.2019.8683155",
+      "Preprint": "https://arxiv.org/abs/1901.00463"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "imbiriba2019changedetectiongp",
+    "title": "Change Detection and Gaussian Process inference in piecewise stationary environments under noisy inputs",
+    "authors": "T. Imbiriba, G. LaMountain, P. Wu, D. Erdoğmuş, P. Closas",
+    "venue": "2019 IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing (CAMSAP)",
+    "year": 2019,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/CAMSAP45676.2019.9022469"
+    }
+  },
+  {
+    "id": "wu2019wifi",
+    "title": "WiFi Fingerprinting and Tracking Using Neural Networks",
+    "authors": "P. Wu, T. Imbiriba, G. LaMountain, J. Vilà-Valls, P. Closas",
+    "venue": "ION GNSS+, The International Technical Meeting of the Satellite Division of The Institute of Navigation",
+    "year": 2019,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.33012/2019.16959"
+    }
+  },
+  {
+    "id": "imbiriba_tsp_2018",
+    "title": "A New Decision-Theory-Based Framework for Echo Canceler Control",
+    "authors": "T. Imbiriba, J. C. M. Bermudez, J. Tourneret, N. J. Bershad",
+    "venue": "IEEE Transactions on Signal Processing",
+    "year": 2018,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TSP.2018.2849748"
+    },
+    "short": "IEEE TSP"
+  },
+  {
+    "id": "imbiriba_lr_ssp2018",
+    "title": "A Low-rank Tensor Regularization Strategy for Hyperspectral Unmixing",
+    "authors": "T. Imbiriba, R. A. Borsoi, J. C. M. Bermudez",
+    "venue": "2018 IEEE Statistical Signal Processing Workshop (SSP)",
+    "year": 2018,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/SSP.2018.8450853"
+    }
+  },
+  {
+    "id": "imbiriba2018glmm",
+    "title": "Generalized linear mixing model accounting for endmember variability",
+    "authors": "T. Imbiriba, R. A. Borsoi, J. C. M. Bermudez",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2018,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP.2018.8462214",
+      "Preprint": "https://arxiv.org/abs/1710.07723"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "imbiriba_tip_2017",
+    "title": "Band Selection for Nonlinear Unmixing of Hyperspectral Images as a Maximal Clique Problem",
+    "authors": "T. Imbiriba, J. C. M. Bermudez, C. Richard",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2017,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2017.2676344"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "imbiriba_tip_2016",
+    "title": "Nonparametric Detection of Nonlinearly Mixed Pixels and Endmember Estimation in Hyperspectral Images",
+    "authors": "T. Imbiriba, J. C. M. Bermudez, C. Richard, J. Y. Tourneret",
+    "venue": "IEEE Transactions on Image Processing",
+    "year": 2016,
+    "type": "Journal",
+    "links": {
+      "DOI": "https://doi.org/10.1109/TIP.2015.2509258",
+      "Preprint": "https://arxiv.org/abs/1503.05521"
+    },
+    "short": "IEEE TIP"
+  },
+  {
+    "id": "imbiriba2015",
+    "title": "Band selection in RKHS for fast nonlinear unmixing of hyperspectral images",
+    "authors": "T. Imbiriba, J. C. M. Bermudez, C. Richard, J.- Y. Tourneret",
+    "venue": "2015 23rd European Signal Processing Conference (EUSIPCO)",
+    "year": 2015,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/EUSIPCO.2015.7362664"
+    }
+  },
+  {
+    "id": "imbiriba2014",
+    "title": "Detection of nonlinear mixtures using Gaussian processes: Application to hyperspectral imaging",
+    "authors": "T. Imbiriba, J. C. M. Bermudez, J.- Y. Tourneret, C. Richard",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "year": 2014,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ICASSP.2014.6855148"
+    },
+    "short": "ICASSP"
+  },
+  {
+    "id": "borges2008ga",
+    "title": "GASpeech: A Framework for Automatically Estimating Input Parameters of Klatt's Speech Synthesizer",
+    "authors": "J. Borges, I. Couto, F. Oliveira, T. Imbiriba, A. Klautau",
+    "venue": "2008 10th Brazilian Symposium on Neural Networks",
+    "year": 2008,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/SBRN.2008.23"
+    }
+  },
+  {
+    "id": "figueiredo2006automatically",
+    "title": "Automatically estimating the input parameters of formant-based speech synthesizers",
+    "authors": "A. Figueiredo, T. Imbiriba, E. Bruckert, A. Klautau",
+    "venue": "Congresso Brasileiro de Computação: Workshop de Tecnologia da Informaçao e da Linguagem Humana-TIL 2006. October, 23-27, Ribeirao Preto-SP-Brazil",
+    "year": 2006,
+    "type": "Conference",
+    "links": {}
+  },
+  {
+    "id": "hosn2006",
+    "title": "New resources for Brazilian Portuguese: Results for grapheme-to-phoneme and phone classification",
+    "authors": "C. Hosn, L. A. Baptista, T. Imbiriba, A. Klautau",
+    "venue": "Telecommunications Symposium, 2006 International",
+    "year": 2006,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/ITS.2006.4433322"
+    }
+  },
+  {
+    "id": "imbiriba2005_sbrt",
+    "title": "Speaker Verification with SVM and DGMM",
+    "authors": "T. C. O. Imbiriba, R. Marinho, A. Castro, A. Klautau",
+    "venue": "XII Simpósio Brasileiro de Telecomunicações",
+    "year": 2005,
+    "type": "Conference",
+    "links": {
+      "Paper": "https://biblioteca.sbrt.org.br/articlefile/3198.pdf"
+    }
+  },
+  {
+    "id": "imbiriba2005applying",
+    "title": "Applying Discriminative Learning to Speaker Verification",
+    "authors": "T. Imbiriba, R. Marinho, A. Castro, A. Klautau",
+    "venue": "Congresso Brasileiro de Computação-Workshop TIL",
+    "year": 2005,
+    "type": "Conference",
+    "links": {
+      "Paper": "http://www.nilc.icmc.usp.br/til/til2005_English/arq0067.pdf"
+    }
+  },
+  {
+    "id": "imbiriba2004",
+    "title": "GMM and kernel-based speaker recognition with the ISIP toolkit",
+    "authors": "T. Imbiriba, A. Klautau, N. Parihar, S. Raghavan, J. Picone",
+    "venue": "Machine Learning for Signal Processing, 2004. Proceedings of the 2004 14th IEEE Signal Processing Society Workshop",
+    "year": 2004,
+    "type": "Conference",
+    "links": {
+      "DOI": "https://doi.org/10.1109/MLSP.2004.1422996"
+    }
+  }
+]
